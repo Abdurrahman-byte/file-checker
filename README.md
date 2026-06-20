@@ -1,10 +1,10 @@
-# 📁 File Checker Utility
+📁 File Checker Utility
 
 A simple command-line Python application that helps users interact with the file system by checking whether files exist, displaying the current working directory, and listing files in a folder.
 
----
 
-## 📌 Overview
+
+📌 Overview
 
 The File Checker Utility is a beginner-friendly Python project designed to demonstrate how to work with the operating system using Python's built-in `os` module.
 
@@ -14,9 +14,9 @@ The application provides a menu-driven interface that allows users to:
 * View the current working directory
 * Display files and folders in the current directory
 
----
 
-## ✨ Features
+
+✨ Features
 
 * 🔍 Check if a file exists
 * 📂 Display the current working directory
@@ -24,23 +24,23 @@ The application provides a menu-driven interface that allows users to:
 * 🔄 Menu-driven interface
 * 🚪 Graceful program exit
 
----
 
-## 🛠️ Technologies Used
+
+🛠️ Technologies Used
 
 * Python 3
 * OS Module (`os`)
 * File System Operations
 * Loops and Conditional Statements
 
----
 
-## 🚀 How to Run
 
-### 1. Clone the repository
+🚀 How to Run
+
+1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/file-checker-utility.git
+git clone https://github.com/Abdurrahman-byte/file-checker-utility.git
 ```
 
 2. Navigate to the project folder
